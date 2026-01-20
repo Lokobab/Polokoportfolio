@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects | Poloko Baboile</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="siteHeader"></div>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <h1>Projects</h1>
+        <p class="lead">Selected demos (problem, architecture, tools, outcomes).</p>
+
+        <div class="filters" role="toolbar" aria-label="Project filters">
+          <button class="chip is-active" data-filter="all">All</button>
+          <button class="chip" data-filter="cloud">Cloud</button>
+          <button class="chip" data-filter="iac">IaC</button>
+          <button class="chip" data-filter="security">Security</button>
+          <button class="chip" data-filter="web">Web</button>
+        </div>
+
+        <div id="projectsGrid" class="grid projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

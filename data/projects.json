@@ -1,0 +1,32 @@
+[
+  {
+    "id": "terraform-lab",
+    "title": "Terraform Infrastructure Lab (GCP/Azure)",
+    "tags": ["cloud", "iac"],
+    "summary": "Provisioned a VM + networking using Terraform to demonstrate repeatable infrastructure.",
+    "tools": ["Terraform", "GCP", "Azure"],
+    "problem": "Manual provisioning is inconsistent and hard to reproduce for learners.",
+    "architecture": "IaC -> Provider -> Network + VM -> Output endpoints",
+    "outcomes": ["Repeatable deployments", "Clear infra component breakdown", "Introduced state/variables/outputs"]
+  },
+  {
+    "id": "sentinel-demo",
+    "title": "Security Monitoring Demo (SIEM Fundamentals)",
+    "tags": ["security", "cloud"],
+    "summary": "Demonstrated logging concepts and basic alerting workflows for security awareness.",
+    "tools": ["Microsoft Sentinel", "Log Analytics"],
+    "problem": "Learners struggle to connect logs to real detection workflows.",
+    "architecture": "Data sources -> Log workspace -> Queries/Analytics -> Alerts",
+    "outcomes": ["Improved telemetry understanding", "Introduced incident workflow basics"]
+  },
+  {
+    "id": "cloud-deploy-web",
+    "title": "Web App Deployment Demo (End-to-End)",
+    "tags": ["web", "cloud"],
+    "summary": "Built a simple web app and deployed it to demonstrate hosting, access, and maintenance.",
+    "tools": ["HTML", "CSS", "JavaScript", "Cloud Hosting"],
+    "problem": "Students learn services but lack end-to-end deployment context.",
+    "architecture": "Frontend -> Hosting -> DNS/Access -> Monitoring basics",
+    "outcomes": ["Connected cloud concepts to a tangible deliverable", "Introduced deployment hygiene"]
+  }
+]

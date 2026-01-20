@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Poloko Baboile</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="siteHeader"></div>
+
+ <main id="main">
+  <section class="section">
+    <div class="container">
+      <h1>Contact</h1>
+      <p class="lead">For cloud training, junior cloud roles, collaborations, or project discussions.</p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <label>
+          Name
+          <input name="name" required />
+        </label>
+
+        <label>
+          Email
+          <input name="email" type="email" required />
+        </label>
+
+        <label>
+          Message
+          <textarea name="message" rows="6" required></textarea>
+        </label>
+
+        <button class="btn" type="submit">Send</button>
+        <p id="formStatus" class="form-status" role="status"></p>
+      </form>
+
+      <div class="contact-links">
+        <p><a href="mailto:polokobaboile@gmail.com">polokobaboile@gmail.com</a></p>
+        <p><a href="https://www.linkedin.com/in/poloko-baboile" target="_blank" rel="noreferrer">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+  <div id="siteFooter"></div>
+  <script src="js/main.js"></script>
+  
+  <script>
+  document.addEventListener("submit", (e) => {
+    const form = e.target;
+    if (!form || form.id !== "contactForm") return;
+
+    e.preventDefault();
+    const fd = new FormData(form);
+
+    const name = (fd.get("name") || "").toString().trim();
+    const email = (fd.get("email") || "").toString().trim();
+    const message = (fd.get("message") || "").toString().trim();
+
+    const statusEl = document.getElementById("formStatus");
+
+    if (!name || !email || !message) {
+      statusEl.textContent = "Please complete all fields.";
+      return;
+    }
+    if (!/^\S+@\S+\.\S+$/.test(email)) {
+      statusEl.textContent = "Please enter a valid email address.";
+      return;
+    }
+
+    const subject = encodeURIComponent(`Portfolio contact from ${name}`);
+    const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+    window.location.href = `mailto:polokobaboile@gmail.com?subject=${subject}&body=${body}`;
+
+    statusEl.textContent = "Opening your email client...";
+  });
+</script>
+
+</body>
+</html>
